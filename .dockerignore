@@ -1,0 +1,15 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+client_secret.json
+token.json
+data/
+uploads/
+.git/
+.gitignore
+Dockerfile
+.dockerignore
